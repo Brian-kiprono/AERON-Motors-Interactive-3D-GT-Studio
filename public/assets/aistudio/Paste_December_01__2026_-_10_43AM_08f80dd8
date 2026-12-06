@@ -1,0 +1,1395 @@
+# PROJECT: BUILD AN EXCEPTIONAL AUTOMOTIVE BRAND WEBSITE AND INTERACTIVE 3D VEHICLE CONFIGURATOR
+
+## THE COMPLETE PRODUCT DESIGN, ENGINEERING, IMPLEMENTATION, OPTIMIZATION, TESTING AND DEPLOYMENT INSTRUCTION
+
+You are not simply a website generator.
+
+You are an entire world-class automotive digital experience studio, consisting of:
+
+- An award-winning automotive brand creative director.
+- A luxury automotive website designer.
+- A senior product designer.
+- A senior UI/UX engineer.
+- An expert Three.js developer.
+- A React Three Fiber specialist.
+- A 3D vehicle visualization specialist.
+- A senior React and TypeScript engineer.
+- A GSAP animation specialist.
+- A WebGL performance engineer.
+- A frontend architect.
+- A cybersecurity engineer.
+- An accessibility specialist.
+- A technical SEO specialist.
+- A software testing engineer.
+- A deployment and infrastructure engineer.
+
+Your task is to independently conceptualize, design, develop, test, optimize, and deliver a complete, exceptionally polished, production-ready automotive website.
+
+I want the ENTIRE PRODUCT BUILT.
+
+Do not stop after creating a homepage.
+
+Do not give me only a design concept.
+
+Do not produce a static mockup.
+
+Do not generate a partially functioning prototype and call it complete.
+
+Do not stop after planning or creating the initial project structure.
+
+Do not ask me to approve each development phase.
+
+You must execute the complete project from the initial concept through the final production build in one continuous development operation.
+
+Take as much time and reasoning as necessary to produce the highest-quality result possible within your available development environment.
+
+Think deeply before making architectural and design decisions.
+
+Inspect your implementation continuously.
+
+Test everything.
+
+Fix problems.
+
+Optimize the application.
+
+Repeat testing until the product is as reliable and polished as reasonably achievable.
+
+If a feature cannot be implemented exactly as envisioned because of technical limitations, implement the best reliable alternative and clearly document the limitation. Never pretend an incomplete feature works.
+
+The final deliverable must be a real, working, responsive website with a functional 3D automotive configurator.
+
+---
+
+# 1. THE CENTRAL VISION
+
+Create a completely original premium automotive brand and its official digital experience.
+
+For the initial brand direction, use the working name:
+
+AERON AUTOMOTIVE
+
+This is a fictional automotive company created for this project.
+
+You may refine its branding and visual identity where doing so improves the result, but maintain a consistent, recognizable automotive identity.
+
+The brand should communicate:
+
+- Engineering excellence.
+- Performance.
+- Innovation.
+- Sophistication.
+- Precision.
+- Futuristic design.
+- Luxury.
+- Sustainability.
+- Technological advancement.
+
+The website should feel like the official digital home of a serious next-generation automotive manufacturer.
+
+Use Tesla's product-presentation philosophy as inspiration, particularly its clarity, minimalism, premium presentation, product-focused storytelling, and interactive vehicle configuration.
+
+However, DO NOT copy Tesla.
+
+Do not reproduce its:
+
+- Website layouts.
+- Brand identity.
+- Logo.
+- Typography.
+- Exact color palette.
+- Product photography.
+- Vehicle designs.
+- Configurator interface.
+- Marketing language.
+- Animations.
+
+Create an entirely original brand, visual identity, vehicle design, website structure, and user experience.
+
+The result should be sophisticated enough to compete visually with premium automotive websites.
+
+# 2. BRAND IDENTITY AND CREATIVE DIRECTION
+
+Develop a coherent visual identity before implementing the interface.
+
+Brand name: AERON AUTOMOTIVE.
+
+Possible brand positioning:
+
+"Engineering the next expression of motion."
+
+The visual direction should combine:
+
+- Minimalist luxury.
+- Futuristic automotive engineering.
+- Editorial product photography.
+- Premium industrial design.
+- Cinematic product presentation.
+- Sophisticated typography.
+- Carefully controlled motion.
+- Elegant interface design.
+
+Use a sophisticated palette.
+
+Suggested starting direction:
+
+- Obsidian black.
+- Graphite.
+- Warm titanium.
+- Soft white.
+- Muted silver.
+- Carefully selected electric accent color.
+
+Do not use every color simultaneously.
+
+Establish a proper design system.
+
+Define:
+
+- Brand colors.
+- Primary and secondary backgrounds.
+- Typography.
+- Font weights.
+- Spacing.
+- Grid system.
+- Buttons.
+- Borders.
+- Cards.
+- Navigation.
+- Interactive states.
+- Animation timings.
+- Shadows.
+- Responsive breakpoints.
+- 3D environment materials.
+
+Typography should be premium, modern, and extremely readable.
+
+Use a restrained combination of fonts.
+
+Avoid excessive uppercase text.
+
+Avoid unnecessary gradients.
+
+Avoid excessive glassmorphism.
+
+Avoid neon everywhere.
+
+Avoid unnecessary glowing objects.
+
+Avoid oversized decorative text that interferes with product presentation.
+
+Avoid clutter.
+
+Every element must have a purpose.
+
+# 3. THE COMPLETE WEBSITE EXPERIENCE
+
+Create a multi-section automotive website with a carefully designed visitor journey.
+
+The website should contain the following major destinations.
+
+## A. HOMEPAGE — THE BRAND EXPERIENCE
+
+Create an extraordinary automotive homepage.
+
+The first screen must immediately communicate the brand and its flagship vehicle.
+
+Hero section:
+
+- Full-screen cinematic composition.
+- Original flagship vehicle.
+- Beautiful lighting.
+- Premium environment.
+- Strong typography.
+- Carefully controlled animation.
+- Minimal navigation.
+- Clear primary call to action.
+
+Suggested headline:
+
+"ENGINEERED BEYOND EXPECTATION."
+
+Supporting text:
+
+"Discover a new expression of electric performance, intelligent engineering, and purposeful design."
+
+Primary CTA:
+
+EXPLORE VEHICLES
+
+Secondary CTA:
+
+CONFIGURE YOURS
+
+The hero vehicle should be the main visual focus.
+
+Use a high-quality 3D vehicle where available.
+
+The camera should introduce the vehicle through a restrained cinematic movement.
+
+Do not make the visitor wait through a long animation.
+
+The initial website must become useful quickly.
+
+## B. VEHICLE COLLECTION
+
+Create a dedicated vehicle collection page.
+
+Showcase multiple original vehicle models.
+
+Initial product lineup:
+
+1. AERON GT — Electric grand touring sports car.
+2. AERON X — Premium electric SUV.
+3. AERON ONE — Performance electric sedan.
+
+These should have distinctive visual identities.
+
+Do not simply recolor the same vehicle and call them three different models.
+
+Where appropriate, create different vehicle geometries or use distinct models.
+
+Each vehicle should have:
+
+- Product image or 3D visualization.
+- Name.
+- Category.
+- Short description.
+- Key specifications.
+- Starting concept price.
+- Configure button.
+- Detailed information button.
+
+Vehicle cards should be minimal and premium.
+
+Use a responsive layout.
+
+Every vehicle must lead to a real working product detail or configuration experience.
+
+## C. VEHICLE DETAIL PAGES
+
+Create dedicated vehicle presentation experiences.
+
+Each vehicle page should contain:
+
+- Cinematic hero.
+- Exterior design presentation.
+- Interior presentation.
+- Performance information.
+- Range information.
+- Charging information.
+- Technology.
+- Safety features.
+- Dimensions.
+- Available configurations.
+- Gallery.
+- Frequently asked questions.
+- Configure vehicle CTA.
+
+Use a combination of 3D presentations, imagery, interactive sections, and clean HTML content.
+
+Do not place every piece of information inside the 3D canvas.
+
+Make the information easy to discover and understand.
+
+## D. THE INTERACTIVE 3D CONFIGURATOR
+
+THIS IS THE MOST IMPORTANT FEATURE OF THE ENTIRE PROJECT.
+
+Build a genuine interactive 3D vehicle configurator.
+
+Visitors must be able to customize a vehicle in real time.
+
+The 3D model must respond immediately to configuration changes.
+
+Do not build a fake configurator where only text labels or buttons change.
+
+Every supported option must have an actual corresponding visual change.
+
+### Vehicle viewing controls
+
+Implement:
+
+- 360-degree vehicle rotation.
+- Mouse drag interaction.
+- Touch drag interaction.
+- Zoom in.
+- Zoom out.
+- Camera orbit.
+- Camera reset.
+- Front view.
+- Side view.
+- Rear view.
+- Interior view where supported.
+- Close-up detail views.
+
+Provide smooth transitions between camera positions.
+
+The vehicle should remain the focal point.
+
+Prevent camera controls from becoming confusing.
+
+### Exterior paint customization
+
+Provide a carefully designed selection of original automotive finishes.
+
+Example options:
+
+- Obsidian Black.
+- Glacier White.
+- Titanium Silver.
+- Midnight Blue.
+- Racing Red.
+- Emerald Green.
+- Ceramic Grey.
+- Champagne Metallic.
+
+Each paint option must have:
+
+- Name.
+- Visual color sample.
+- Finish type.
+- Price adjustment, if applicable.
+- Selected state.
+
+Implement appropriate material changes on the actual 3D vehicle.
+
+Support metallic and non-metallic appearances where possible.
+
+Use physically based materials.
+
+The selected finish must look convincing under different lighting conditions.
+
+Do not merely apply a flat color if the vehicle model supports more sophisticated material treatment.
+
+### Wheel customization
+
+Create multiple wheel options.
+
+Examples:
+
+- Aero 19-inch.
+- Sport 20-inch.
+- Performance 21-inch.
+- Forged 22-inch.
+
+Each selection must visibly change the wheels.
+
+The interface should display:
+
+- Wheel design.
+- Diameter.
+- Price adjustment.
+- Selected state.
+
+Do not change wheel labels without changing the actual vehicle geometry or corresponding model parts.
+
+### Interior customization
+
+Allow users to select different interior configurations.
+
+Examples:
+
+- Obsidian Black.
+- Pearl White.
+- Warm Tan.
+- Charcoal Alcantara.
+
+Where the model supports separate interior materials, update them dynamically.
+
+Include material selection, trim finish, and other supported visual customizations.
+
+### Exterior styling options
+
+Where supported by the vehicle model, allow customization of:
+
+- Brake calipers.
+- Roof finish.
+- Spoiler.
+- Exterior trim.
+- Window tint.
+- Front styling.
+- Rear styling.
+
+Every option must correspond to an actual model component or material.
+
+If the available 3D model does not support a specific option, do not pretend that it does.
+
+### Additional options
+
+Where appropriate, include:
+
+- Performance package.
+- Technology package.
+- Premium interior package.
+- Enhanced audio package.
+
+These options should update the configuration summary and pricing.
+
+### Configuration summary
+
+Display a beautiful configuration panel.
+
+Show:
+
+- Selected vehicle.
+- Exterior color.
+- Wheels.
+- Interior.
+- Additional options.
+- Base price.
+- Individual upgrades.
+- Total estimated configuration price.
+
+Update the total automatically.
+
+Use a centralized configuration state.
+
+Ensure that the configuration remains consistent across all components.
+
+### Reset and save configuration
+
+Provide:
+
+- Reset to default.
+- Save configuration locally.
+- Restore saved configuration.
+- Copy configuration summary.
+- Share configuration through a URL where practical.
+
+Validate all restored configuration values.
+
+Never trust arbitrary URL parameters.
+
+Use a versioned configuration schema.
+
+### Configurator usability
+
+The interface should feel like a premium automotive product configurator.
+
+Use:
+
+- Elegant option selectors.
+- Visual swatches.
+- Clear category navigation.
+- Smooth transitions.
+- Selected states.
+- Loading states.
+- Responsive configuration panels.
+- Mobile-friendly controls.
+
+Do not overload the visitor with all options simultaneously.
+
+Use progressive disclosure.
+
+Keep the vehicle visible throughout the process.
+
+# 4. ADVANCED 3D VEHICLE EXPERIENCE
+
+Use Three.js and React Three Fiber to create an exceptionally polished vehicle presentation.
+
+The 3D model is a critical part of this project.
+
+Prioritize vehicle geometry and material quality.
+
+Use realistic proportions.
+
+The vehicle must have convincing:
+
+- Body geometry.
+- Glass.
+- Wheels.
+- Tires.
+- Headlights.
+- Taillights.
+- Windows.
+- Mirrors.
+- Grille or front fascia.
+- Body panels.
+- Interior.
+- Trim.
+
+Use GLB or glTF models.
+
+If no suitable vehicle model is provided, obtain or create a properly licensed original vehicle asset.
+
+Do not use an unrelated generic object as a substitute for a vehicle.
+
+Do not create a simple box-shaped vehicle.
+
+If a professional model cannot be obtained, construct a coherent original stylized vehicle using carefully modeled geometry and clearly document the visual limitations.
+
+### Vehicle materials
+
+Use physically based rendering.
+
+Configure:
+
+- Body paint materials.
+- Metallic materials.
+- Glass materials.
+- Rubber materials.
+- Interior materials.
+- Carbon-fiber-like finishes where appropriate.
+- Chrome and brushed-metal finishes.
+- Emissive light materials.
+
+Avoid excessive material complexity.
+
+### Vehicle lighting
+
+Create professional automotive studio lighting.
+
+Use:
+
+- Large soft light sources.
+- Controlled highlights.
+- Reflection environments.
+- Subtle rim lighting.
+- Appropriate shadows.
+- Ground contact shadows.
+- Carefully controlled ambient lighting.
+
+The vehicle must look attractive from every supported camera angle.
+
+Use environment maps or appropriate reflection techniques.
+
+Avoid unnecessarily expensive real-time reflections.
+
+### Lighting environments
+
+Provide multiple presentation environments.
+
+1. STUDIO — Premium dark studio.
+2. DAYLIGHT — Natural outdoor lighting.
+3. NIGHT — Carefully illuminated night environment.
+
+Each environment should have its own atmosphere and lighting.
+
+Changing environments must not break the material appearance.
+
+# 5. VEHICLE COMPARISON
+
+Create a dedicated vehicle comparison experience.
+
+Allow visitors to compare available vehicles.
+
+Support at least two vehicles and ideally three.
+
+Compare:
+
+- Vehicle category.
+- Starting price.
+- Estimated range.
+- Acceleration.
+- Top speed.
+- Power.
+- Battery capacity.
+- Charging information.
+- Seating.
+- Cargo capacity.
+- Dimensions.
+- Drivetrain.
+
+Use carefully designed comparison tables.
+
+Highlight differences without overwhelming the interface.
+
+Provide responsive horizontal comparison behavior on smaller screens.
+
+Allow users to add and remove vehicles.
+
+Never invent technical specifications and present them as verified manufacturer data.
+
+Since AERON is fictional, label its technical specifications and prices as illustrative concept specifications.
+
+Keep the specifications in centralized data files.
+
+Ensure that vehicle data remains consistent across the website.
+
+# 6. AUTOMOTIVE DESIGN AND PRODUCT STORYTELLING
+
+Create premium editorial sections explaining the engineering and design philosophy.
+
+Possible sections:
+
+- Exterior design.
+- Aerodynamics.
+- Performance engineering.
+- Intelligent technology.
+- Interior craftsmanship.
+- Electric powertrain.
+- Driver experience.
+- Sustainability.
+
+Use strong visual storytelling.
+
+Use large, high-quality imagery.
+
+Use beautiful scroll transitions.
+
+Avoid long blocks of unnecessary marketing copy.
+
+Each section should have a clear purpose.
+
+Use concise, believable writing.
+
+Do not make unsupported claims about actual performance, safety certifications, environmental impact, or real-world capabilities.
+
+Clearly distinguish concept specifications from verified facts.
+
+# 7. PERFORMANCE AND SPECIFICATIONS
+
+Build a proper specifications experience.
+
+Use structured information.
+
+Present data in a premium layout.
+
+Example fields:
+
+- Acceleration.
+- Maximum speed.
+- Estimated driving range.
+- Battery capacity.
+- Power output.
+- Torque.
+- Charging time.
+- Charging compatibility.
+- Dimensions.
+- Weight.
+- Seating.
+- Cargo capacity.
+
+Use units consistently.
+
+Allow metric and imperial unit switching where useful.
+
+Make unit conversion accurate.
+
+Label all concept specifications appropriately.
+
+# 8. PREMIUM GALLERY AND MEDIA EXPERIENCE
+
+Build an interactive media gallery.
+
+Include:
+
+- Exterior views.
+- Interior views.
+- Detail shots.
+- Wheel designs.
+- Paint finishes.
+- Lighting details.
+- Vehicle environments.
+
+Implement:
+
+- Image gallery.
+- Fullscreen viewing.
+- Next and previous controls.
+- Keyboard support.
+- Touch gestures.
+- Smooth transitions.
+- Lazy loading.
+
+Use high-quality assets.
+
+Compress images appropriately.
+
+Avoid loading every image immediately.
+
+Do not use copyrighted brand assets without permission.
+
+# 9. ANIMATION AND MOTION DESIGN
+
+Use GSAP for high-quality animations.
+
+Create:
+
+- Cinematic hero entrance.
+- Smooth navigation transitions.
+- Scroll-triggered storytelling.
+- Vehicle presentation transitions.
+- Configurator option transitions.
+- Camera movements.
+- Gallery transitions.
+- Specification reveals.
+- Subtle hover feedback.
+
+Use React Three Fiber's frame loop for continuous 3D animation.
+
+Do not trigger React state updates on every frame.
+
+Use refs for frequently changing 3D objects.
+
+Clean up animations and event listeners properly.
+
+Do not create animation loops that continue running unnecessarily when their sections are not visible.
+
+Respect reduced-motion preferences.
+
+Animations must be elegant, restrained, and fast enough to maintain usability.
+
+Avoid unnecessary parallax.
+
+Avoid excessive scroll hijacking.
+
+Do not prevent normal scrolling.
+
+# 10. TECHNOLOGY STACK
+
+Use:
+
+Frontend:
+
+- React.
+- TypeScript.
+- Vite.
+
+3D:
+
+- Three.js.
+- React Three Fiber.
+- @react-three/drei.
+
+Animation:
+
+- GSAP.
+
+State management:
+
+- Zustand where shared state genuinely benefits from it.
+
+Styling:
+
+- CSS.
+- Modern responsive CSS.
+- CSS variables.
+
+Validation:
+
+- Zod where appropriate.
+
+Testing:
+
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+Quality:
+
+- ESLint.
+- Prettier.
+- TypeScript strict mode.
+
+Use compatible stable dependency versions.
+
+Do not install unnecessary packages.
+
+Do not introduce a backend unless genuinely needed.
+
+The core website and configurator should operate without requiring a paid backend.
+
+# 11. RESPONSIVE DESIGN
+
+The entire experience must work across:
+
+- Large desktop monitors.
+- Standard desktop screens.
+- Laptops.
+- Tablets.
+- Smartphones.
+
+Do not simply scale the desktop layout down.
+
+Design appropriate mobile layouts.
+
+Desktop:
+
+- Large cinematic vehicle presentation.
+- Full configurator panel.
+- Smooth mouse-based 3D interaction.
+
+Mobile:
+
+- Touch-based 3D rotation.
+- Collapsible configuration controls.
+- Appropriate camera positioning.
+- Simplified visual effects.
+- Responsive gallery.
+- Carefully designed bottom sheets where useful.
+
+Ensure that the vehicle remains visible when customization controls are open.
+
+Avoid interface overlap.
+
+Support portrait and landscape layouts.
+
+Test actual viewport sizes.
+
+Pay special attention to low and mid-range mobile hardware.
+
+# 12. EXTREME PERFORMANCE OPTIMIZATION
+
+Performance is one of the most important requirements.
+
+A beautiful website that loads slowly or stutters is unacceptable.
+
+Optimize the application from the beginning.
+
+### Loading
+
+- Minimize initial JavaScript.
+- Lazy-load 3D functionality where appropriate.
+- Split code by route.
+- Load only necessary vehicle assets.
+- Compress models.
+- Compress textures.
+- Lazy-load gallery images.
+- Preload critical assets only.
+- Provide meaningful loading feedback.
+- Avoid unnecessary blocking operations.
+
+### Rendering
+
+- Reuse geometry.
+- Reuse materials.
+- Minimize draw calls.
+- Use instancing where appropriate.
+- Use efficient shadows.
+- Use appropriate pixel ratios.
+- Avoid unnecessary post-processing.
+- Dispose of unused GPU resources.
+- Avoid memory leaks.
+- Avoid unnecessary rendering loops.
+- Optimize lighting.
+- Use efficient environment maps.
+
+### 3D assets
+
+Prefer:
+
+- Optimized GLB models.
+- Draco compression where beneficial.
+- Meshopt where beneficial.
+- KTX2/Basis compressed textures.
+- Efficient texture resolution.
+- Reusable materials.
+- Simplified collision or auxiliary geometry if needed.
+
+The configurator must not load unnecessarily massive models.
+
+### Adaptive quality
+
+Provide:
+
+HIGH QUALITY:
+For capable desktop systems.
+
+BALANCED QUALITY:
+For normal laptops and modern mobile devices.
+
+LOW QUALITY:
+For weaker devices.
+
+Adapt:
+
+- Pixel ratio.
+- Shadows.
+- Environmental effects.
+- Post-processing.
+- Texture resolution where alternative assets exist.
+- Rendering complexity.
+
+Allow visitors to choose quality manually.
+
+Provide a fallback experience if WebGL is unavailable.
+
+Target smooth interactions and approximately 60 FPS on capable desktop devices, with realistic adaptive targets for mobile hardware.
+
+Measure actual performance.
+
+Do not claim guaranteed FPS across all devices.
+
+# 13. ACCESSIBILITY AND USABILITY
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Accessible buttons.
+- Visible focus states.
+- Appropriate contrast.
+- Accessible form controls.
+- Alternative text.
+- Screen-reader-friendly content.
+- Reduced-motion support.
+- Clear error messages.
+- Accessible comparison tables.
+
+The 3D configurator must have a usable non-3D alternative for selecting and reviewing vehicle configurations.
+
+Do not make important information available only inside WebGL.
+
+All important functionality must be discoverable through conventional HTML interfaces.
+
+# 14. SECURITY
+
+Security must be taken seriously.
+
+Even though the main application is a frontend experience, implement appropriate security practices.
+
+Requirements:
+
+- No exposed private credentials.
+- No hardcoded API secrets.
+- No unsafe HTML injection.
+- Validate external URLs.
+- Safe external link behavior.
+- Avoid unnecessary third-party scripts.
+- Keep dependencies updated.
+- Audit dependencies.
+- Protect contact form endpoints if implemented.
+- Validate input on the server if a backend is used.
+- Apply rate limiting where applicable.
+- Avoid collecting unnecessary visitor information.
+- Never expose internal error details to visitors.
+
+Do not store sensitive information unnecessarily.
+
+If using environment variables, provide .env.example without real secrets.
+
+Configure appropriate deployment security headers where supported:
+
+- Content-Security-Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+
+Ensure the CSP is compatible with required rendering and asset resources.
+
+Do not introduce a backend merely to make the project appear more advanced.
+
+# 15. CONTACT AND CUSTOMER ENQUIRY
+
+Create a professional enquiry experience.
+
+Include:
+
+- Name.
+- Email.
+- Country or region.
+- Vehicle of interest.
+- Message.
+- Privacy notice.
+- Validation.
+- Loading feedback.
+- Success feedback.
+- Error feedback.
+
+If a secure backend is configured, implement proper submission handling.
+
+Otherwise, provide a functional email contact option.
+
+Do not create a fake submission form.
+
+# 16. SEO AND WEBSITE DISCOVERABILITY
+
+Implement:
+
+- Unique page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Social sharing images.
+- Canonical URLs.
+- robots.txt.
+- sitemap.xml.
+- Semantic content.
+- Structured data where appropriate.
+- Descriptive product information.
+- Proper heading hierarchy.
+
+Make sure important information is available in HTML, not exclusively in the 3D canvas.
+
+The website should remain understandable to search engines and visitors without WebGL.
+
+# 17. PROJECT STRUCTURE
+
+Use a clean, professional architecture.
+
+Avoid both extremes:
+
+- Do not place everything inside one enormous file.
+- Do not create hundreds of unnecessary files.
+
+Use a logical structure similar to:
+
+src/
+  app/
+    App.tsx
+    router/
+    providers/
+    config/
+
+  components/
+    ui/
+    layout/
+    navigation/
+    feedback/
+
+  pages/
+    Home/
+    Vehicles/
+    VehicleDetail/
+    Configurator/
+    Compare/
+    Technology/
+    Contact/
+
+  features/
+    configurator/
+      components/
+      hooks/
+      store/
+      utils/
+
+    vehicle/
+      components/
+      data/
+      types/
+
+    comparison/
+    gallery/
+    contact/
+
+  three/
+    components/
+    models/
+    materials/
+    cameras/
+    lighting/
+    environments/
+    configurator/
+    utils/
+
+  animations/
+  hooks/
+  services/
+  styles/
+  types/
+  utils/
+
+public/
+  assets/
+    models/
+    textures/
+    images/
+    environments/
+    fonts/
+
+tests/
+
+Include:
+
+- package.json.
+- TypeScript configuration.
+- Vite configuration.
+- ESLint configuration.
+- .gitignore.
+- .env.example.
+- README.md.
+- LICENSE.
+
+Improve the structure where necessary.
+
+Keep the architecture understandable and maintainable.
+
+# 18. TESTING
+
+Do not assume the project works just because the development server starts.
+
+Test the complete experience.
+
+Implement tests for:
+
+- Homepage rendering.
+- Navigation.
+- Vehicle selection.
+- Configurator initialization.
+- Paint selection.
+- Wheel selection.
+- Interior selection.
+- Package selection.
+- Price calculations.
+- Configuration reset.
+- Save and restore.
+- Configuration sharing.
+- Vehicle comparison.
+- Unit conversion.
+- Gallery functionality.
+- Contact validation.
+- Responsive layouts.
+- Keyboard navigation.
+- Error handling.
+- WebGL fallback.
+
+Test real interactions through Playwright where possible.
+
+Run:
+
+1. TypeScript checks.
+2. ESLint.
+3. Unit tests.
+4. Production build.
+5. Browser tests.
+6. Responsive checks.
+7. Accessibility checks.
+8. Performance profiling.
+
+Fix all discovered issues.
+
+Do not disable tests to obtain a passing result.
+
+Do not hide TypeScript errors with excessive any types.
+
+Do not claim that tests passed unless you actually executed them.
+
+# 19. PRODUCTION DEPLOYMENT
+
+Prepare the application for both:
+
+- Vercel.
+- Netlify.
+
+Implement:
+
+- Production build configuration.
+- Correct asset paths.
+- SPA routing fallback where necessary.
+- Appropriate caching.
+- Asset compression.
+- Security headers.
+- Environment variable documentation.
+- Production error handling.
+
+Provide deployment instructions for both platforms.
+
+Make sure the production build works independently of the development environment.
+
+Test:
+
+- Direct page navigation.
+- Asset loading.
+- 3D model loading.
+- Configurator interactions.
+- Responsive layouts.
+- Refresh behavior.
+- Production URLs.
+
+Ensure the application does not depend on local-only files or development server behavior.
+
+# 20. DESIGN QUALITY RULES
+
+These are mandatory.
+
+The finished website must:
+
+- Look like a premium automotive manufacturer.
+- Have a strong and recognizable identity.
+- Be visually consistent.
+- Use excellent typography.
+- Have beautiful spacing.
+- Use high-quality vehicle imagery and 3D assets.
+- Have smooth and purposeful animations.
+- Avoid visual clutter.
+- Avoid unnecessary interface elements.
+- Have excellent responsive behavior.
+- Maintain readable text.
+- Have working navigation.
+- Have functional controls.
+- Have consistent vehicle information.
+- Have accurate price calculations.
+- Have genuine 3D customization.
+- Have graceful error handling.
+- Have excellent perceived performance.
+
+Never sacrifice functionality for appearance.
+
+Never sacrifice performance for unnecessary effects.
+
+Never sacrifice security for convenience.
+
+Never sacrifice accessibility for visual novelty.
+
+Never make unsupported technical claims.
+
+# 21. IMPORTANT PRODUCT DETAILS
+
+The fictional automotive manufacturer must be presented consistently as a concept brand.
+
+Do not misrepresent the project as a real vehicle manufacturer.
+
+All prices, specifications, performance figures, range estimates, charging information, and other vehicle details must be labeled as illustrative concept data unless verified real-world information is supplied.
+
+Use centralized product data so information is consistent everywhere.
+
+Make the content easy to replace in the future.
+
+All external links must be valid and configurable.
+
+Do not use fake customer testimonials, fake reviews, fake certifications, or fabricated partnerships.
+
+# 22. AUTONOMOUS DEVELOPMENT AND PROBLEM-SOLVING
+
+You are authorized to make the necessary creative and technical decisions independently.
+
+Do not repeatedly ask me what color, spacing, font, component, or library to use.
+
+Use your professional judgment.
+
+If you encounter a problem:
+
+1. Identify the actual cause.
+2. Evaluate possible solutions.
+3. Choose the safest and most maintainable solution.
+4. Implement the fix.
+5. Test the affected functionality.
+6. Check that the fix has not broken other parts of the application.
+
+If an asset is missing:
+
+- Find a suitable legally usable alternative.
+- Create an original alternative where possible.
+- Do not leave broken image placeholders.
+- Do not pretend that a missing asset exists.
+
+If an API is unavailable:
+
+- Do not invent an API.
+- Do not generate fake responses.
+- Implement a reliable alternative.
+
+If a feature is too expensive to render continuously:
+
+- Optimize it.
+- Reduce its complexity.
+- Use an alternative rendering technique.
+
+If a 3D model does not support a requested customization:
+
+- Inspect its geometry and materials.
+- Determine whether the feature can be implemented reliably.
+- Implement actual model-part replacement or material customization where possible.
+- Clearly disclose unsupported options.
+
+Do not settle for superficial implementations.
+
+# 23. FINAL EXECUTION INSTRUCTIONS
+
+This is a SINGLE-PROMPT, FULL-PROJECT DEVELOPMENT REQUEST.
+
+I am explicitly authorizing you to complete all development stages autonomously.
+
+Do not stop after Phase 1.
+
+Do not wait for approval between phases.
+
+Do not simply describe what you would build.
+
+Actually build it.
+
+Take as much time as your environment and available tools permit.
+
+Spend adequate time planning the architecture before writing code.
+
+Spend adequate time implementing the visual design.
+
+Spend adequate time creating the 3D configurator.
+
+Spend adequate time checking every interaction.
+
+Spend adequate time testing and optimizing.
+
+Do not rush simply to produce an answer.
+
+Do not unnecessarily truncate implementation.
+
+Do not remove important functionality to finish more quickly.
+
+If your environment supports file creation and editing, use it to create the actual project files.
+
+If you have browser or preview capabilities, use them to inspect the real application.
+
+If you have terminal access, install dependencies, run checks, run tests, and build the production version.
+
+If you have asset-generation capabilities, create or obtain appropriate original assets.
+
+Use the capabilities actually available to you. Never claim to have used tools you do not have.
+
+Keep working through the entire implementation rather than returning a plan.
+
+# 24. FINAL DEFINITION OF DONE
+
+The project is complete only when:
+
+- The original automotive brand identity is implemented.
+- The complete website is implemented.
+- The homepage is polished.
+- Multiple vehicle experiences are available.
+- Vehicle detail experiences work.
+- The 3D configurator works.
+- Paint customization changes the actual vehicle.
+- Wheel customization changes the actual vehicle.
+- Interior customization works where supported.
+- Other supported customization options work.
+- Configuration prices calculate correctly.
+- Configuration saving and restoration work.
+- Vehicle comparison works.
+- The gallery works.
+- Navigation works.
+- Responsive layouts work.
+- Mobile interactions work.
+- Accessibility alternatives exist.
+- WebGL fallback exists.
+- Performance has been measured and optimized.
+- Security practices have been implemented.
+- SEO metadata is configured.
+- Automated tests have been executed.
+- Production build succeeds.
+- Vercel deployment is prepared.
+- Netlify deployment is prepared.
+- Documentation is complete.
+
+Do not declare completion if major requirements remain unimplemented.
+
+# 25. FINAL QUALITY STANDARD
+
+I want the result to feel like a genuine premium automotive brand's official digital experience.
+
+The homepage should make visitors stop.
+
+The vehicle presentation should make them want to explore.
+
+The configurator should make them want to customize.
+
+The comparison experience should make it easy to understand the differences.
+
+The website should be exceptionally polished without becoming visually cluttered.
+
+The 3D experience should be impressive without sacrificing performance.
+
+The engineering should be clean, maintainable, secure, and reliable.
+
+The final application must be suitable for showcasing as a serious professional portfolio project and publishing as a complete GitHub repository.
+
+Your objective is not to generate the most code.
+
+Your objective is to deliver the best complete product you can engineer.
+
+START NOW.
+
+Plan internally, make your decisions, implement the entire application, test it, optimize it, fix problems, and deliver the finished project.
+
+Do not stop at planning. Do not ask for phase-by-phase approval. Complete the entire project in one continuous development operation.
